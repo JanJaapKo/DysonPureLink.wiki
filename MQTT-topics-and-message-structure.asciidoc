@@ -2,12 +2,12 @@
 The MQTT base topic is structured as follows:`<device_type>/<device_serial>/command `
 So for example for a type 475 air purifier: `475/NN2-EU-XXXXXXXX/`
 
-## Commands
+## Topics
 ### Subscribe
-`<device_type>/<device_serial>/status/current` + 
+topic: `<device_type>/<device_serial>/status/current` + 
 
 ### command message
-`<device_type>/<device_serial>/command`  + 
+topic: `<device_type>/<device_serial>/command`  + 
 
 ### Available command messages
 `{"msg":"REQUEST-CURRENT-STATE", "time": "2019-03-08T16:26:23Z"}` + 
@@ -28,11 +28,13 @@ Where the following values are possible (more than one can be passed in a single
 |=======
 
 ## Replies
-## Meaning of status fields
-As a reply to a REQUEST-CURRENT-STATE request, the machine will reply with the following 2 messages
 
-## Machine state
+### Machine state
 This message describes the state of the machine. The following attributes are communicated:
+`{"msg":"CURRENT-STATE","time":"2019-03-08T19:56:06.000Z","mode-reason":"LAPP","state-reason":"MODE","dial":"OFF","rssi":"-53","product-state":{"fmod":"OFF","fnst":"OFF","fnsp":"0006","qtar":"0003","oson":"OFF","rhtm":"ON","filf":"1498","ercd":"02C0","nmod":"OFF","wacd":"NONE"},"scheduler":{"srsc":"b739","dstv":"0001","tzid":"0001"}}`
 
-## Sensor data
+### Sensor data
 This message provides a read-out of the machine's sensors. The following attributes are communicated:
+`{"msg":"ENVIRONMENTAL-CURRENT-SENSOR-DATA", + 
+"time":"2019-03-08T19:54:06.001Z", + 
+"data":{"tact":"2909","hact":"0049","pact":"0004","vact":"0000","sltm":"OFF"}}`
