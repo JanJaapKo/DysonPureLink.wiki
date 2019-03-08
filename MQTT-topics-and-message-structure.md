@@ -10,9 +10,12 @@ So for example for a type 475 air purifier: `475/NN2-EU-XXXXXXXX/`
 `<device_type>/<device_serial>/command` 
 
 ### Available command messages
-`{"msg":"REQUEST-CURRENT-STATE",<br>
-  "time": "2019-03-08T16:26:23Z"}
-`
+`{"msg":"REQUEST-CURRENT-STATE", "time": "2019-03-08T16:26:23Z"}`<br>
+returns CURRENT-STATE and ENVIRONMENTAL-CURRENT-SENSOR-DATA
+
+`{"msg": "STATE-SET", "mode-reason": "LAPP", "data": {"<attribute>": "<value>"}, "time": "2019-03-08T16:35:13Z"}')`
+Where the following values are possible:
+
 
 ## Replies
 ## Meaning of status fields
