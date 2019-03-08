@@ -10,7 +10,7 @@ So for example for a type 475 air purifier: `475/NN2-EU-XXXXXXXX/`
 `<device_type>/<device_serial>/command` 
 
 ### Available command messages
-`{"msg":"REQUEST-CURRENT-STATE",
+`{"msg":"REQUEST-CURRENT-STATE",<br>
   "time": "2019-03-08T16:26:23Z"}
 `
 
