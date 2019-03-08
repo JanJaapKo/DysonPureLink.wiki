@@ -4,24 +4,27 @@ So for example for a type 475 air purifier: `475/NN2-EU-XXXXXXXX/`
 
 ## Commands
 ### Subscribe
-`<device_type>/<device_serial>/status/current`
+`<device_type>/<device_serial>/status/current` + 
 
 ### command message
-`<device_type>/<device_serial>/command` 
+`<device_type>/<device_serial>/command`  + 
 
 ### Available command messages
-`{"msg":"REQUEST-CURRENT-STATE", "time": "2019-03-08T16:26:23Z"}`
+`{"msg":"REQUEST-CURRENT-STATE", "time": "2019-03-08T16:26:23Z"}` + 
 returns CURRENT-STATE and ENVIRONMENTAL-CURRENT-SENSOR-DATA
 
-`{"msg": "STATE-SET", "mode-reason": "LAPP", "data": {"<attribute>": "<value>"}, "time": "2019-03-08T16:35:13Z"}')`
+`{"msg": "STATE-SET", "mode-reason": "LAPP", "data": {"<attribute>": "<value>"}, "time": "2019-03-08T16:35:13Z"}')` + 
 returns message STATE-CHANGE
 
-Where the following values are possible:<br>
+Where the following values are possible (more than one can be passed in a single command): + 
 [width="15%"]
 |=======
 |attribute |value |meaning
-|3 |4 |B
-|5 |6 |C
+|fmod |<OFF;O;AUTO> |Operation mode of the fan
+|fnsp |0001..0010 |Fan speed
+|nmod |ON;OFF |Night mode
+|oson |ON;OFF |Oscillation mode
+|rhtm |ON;OFF |standby monitoring
 |=======
 
 ## Replies
