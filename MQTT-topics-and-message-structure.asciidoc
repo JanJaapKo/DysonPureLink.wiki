@@ -47,16 +47,21 @@ Where the following fields are used: +
 [width="15%"]
 |=======
 |attribute |value |meaning
-|`ercd` |hex value | error code (see table below)
-|`filf` |0..4000 | remaining filter life in hours
+|`ercd` |hex value |Error code (see table below)
+|`filf` |0..4000 |Remaining filter life in hours
 |`fmod` |OFF;ON;AUTO;FAN |Operation mode of the fan
 |`fnsp` |0001..0010 |Fan speed
-|`fnst` |FAN;OFF;ON | state of the fan
+|`fnst` |FAN;OFF;ON |State of the fan
+|`hact` | 0..100% | Relative humidity
 |`nmod` |ON;OFF |Night mode
 |`oson` |ON;OFF |Oscillation mode
+|`pact` |0..9999 |Amount of particles in the air
 |`qtar` |0001;0003;0004 |Air quality target (1 highest, 4 lowest quality)
-|`rhtm` |ON;OFF |standby monitoring
-|`wacd` |string |warning code (see table below)
+|`rhtm` |ON;OFF |Standby monitoring
+|`sltm` |OFF;0..10? |sleep timer
+|`tact` |OFF;0..9999 |Temperature in Kelvin * 10
+|`vact` |INIT;0..9999 |Volatile compounds in the air
+|`wacd` |string |Warning code (see table below)
 |=======
 
 Error codes I ran across so far:
