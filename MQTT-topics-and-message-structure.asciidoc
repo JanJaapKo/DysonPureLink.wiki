@@ -27,7 +27,7 @@ Where the following values are possible (more than one can be passed in a single
 |`rhtm` |ON;OFF |standby monitoring
 |=======
 
-## Replies
+## Replies: topic: `<device_type>/<device_serial>/status/current` 
 
 ### Machine state: CURRENT-STATE
 This message describes the state of the machine. The following attributes are communicated:
@@ -78,3 +78,7 @@ Warning codes I ran across so far:
 |`NONE` |normal
 |`FLTR` |active when filter needs replacement
 |=======
+
+## Replies: topic: `<device_type>/<device_serial>/status/connection` 
+This message seems to be published by the fan on initiation of a connection from any client
+`{"msg":"HELLO","time":"2019-03-07T05:58:26.001Z","model":"X475","version":"21.04.03","protocol":"1.0.0","serialNumber":"NN2-EU-JEA3830A","mac address":"C8:FF:77:DE:C6:27","module hardware":"140762-01-07","module bootloader":"-.-.-.-","module software":"5227","module nwp":"2.11.0.1","product hardware":"141793-01-06","product bootloader":"000000.00.00","product software":"000033.00.3","reset-source":"PWUP"}`
