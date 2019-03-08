@@ -84,3 +84,8 @@ Warning codes I ran across so far:
 topic: `<device_type>/<device_serial>/status/connection`  + 
 This message seems to be published by the fan on initiation of a connection from any client
 `{"msg":"HELLO","time":"2019-03-07T05:58:26.001Z","model":"X475","version":"21.04.03","protocol":"1.0.0","serialNumber":"<serial-number>","mac address":"<mac address>","module hardware":"140762-01-07","module bootloader":"-.-.-.-","module software":"5227","module nwp":"2.11.0.1","product hardware":"141793-01-06","product bootloader":"000000.00.00","product software":"000033.00.3","reset-source":"PWUP"}`
+
+## Replies: status/connection
+topic: `<device_type>/<device_serial>/status/faults`  + 
+This message is published when the app on my phone is loaded + 
+{"msg":"CURRENT-FAULTS","time":"2019-03-08T20:30:56.002Z","product-errors":{"fmco":"OK","stto":"OK","hall":"OK","hamp":"OK","stal":"OK","shrt":"OK","cnfg":"OK","wdog":"OK","ilss":"OK","t&hs":"OK","ibus":"OK","vocs":"OK","dsts":"OK","wfhb":"OK","wfcp":"OK","nvmw":"OK","nvmr":"OK"},"product-warnings":{"fltr":"OK"},"module-errors":{"szme":"OK","szmw":"OK","szps":"OK","szpe":"OK","szpw":"OK","szed":"OK","lspd":"OK","szpi":"OK","szpp":"OK","szhv":"OK","szbv":"OK","szav":"OK"},"module-warnings":{"srnk":"FAIL","stac":"OK","strs":"OK","srmi":"OK","srmu":"OK","nwcs":"OK","nwts":"OK","nwps":"OK","nwss":"OK","nwds":"OK"}}
