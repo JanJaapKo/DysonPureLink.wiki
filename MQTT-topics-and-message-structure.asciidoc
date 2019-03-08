@@ -34,24 +34,42 @@ This message describes the state of the machine. The following attributes are co
 `{"msg":"CURRENT-STATE","time":"2019-03-08T19:56:06.000Z","mode-reason":"LAPP","state-reason":"MODE","dial":"OFF","rssi":"-53","product-state":{"fmod":"OFF","fnst":"OFF","fnsp":"0006","qtar":"0003","oson":"OFF","rhtm":"ON","filf":"1498","ercd":"02C0","nmod":"OFF","wacd":"NONE"},"scheduler":{"srsc":"b739","dstv":"0001","tzid":"0001"}}`
 
 ### Sensor data: ENVIRONMENTAL-CURRENT-SENSOR-DATA
-This message provides a read-out of the machine's sensors. The following attributes are communicated:
+This message provides a read-out of the machine's sensors. The following attributes are communicated: + 
 `{"msg":"ENVIRONMENTAL-CURRENT-SENSOR-DATA", + 
 "time":"2019-03-08T19:54:06.001Z", + 
 "data":{"tact":"2909","hact":"0049","pact":"0004","vact":"0000","sltm":"OFF"}}`
 
 ### status change: STATE-CHANGE
-This message provides an overview of all states current and previous value
-{"msg":"STATE-CHANGE","time":"2019-03-08T19:58:46.001Z","mode-reason":"LAPP","state-reason":"MODE","product-state":{"fmod":["FAN","FAN"],"fnst":["FAN","FAN"],"fnsp":["0006","0005"],"qtar":["0003","0003"],"oson":["OFF","OFF"],"rhtm":["ON","ON"],"filf":["1498","1498"],"ercd":["02C0","02C0"],"nmod":["OFF","OFF"],"wacd":["NONE","NONE"]},"scheduler":{"srsc":"b739","dstv":"0001","tzid":"0001"}}
+This message provides an overview of all states current and previous value: + 
+`{"msg":"STATE-CHANGE","time":"2019-03-08T19:58:46.001Z","mode-reason":"LAPP","state-reason":"MODE","product-state":{"fmod":["FAN","FAN"],"fnst":["FAN","FAN"],"fnsp":["0006","0005"],"qtar":["0003","0003"],"oson":["OFF","OFF"],"rhtm":["ON","ON"],"filf":["1498","1498"],"ercd":["02C0","02C0"],"nmod":["OFF","OFF"],"wacd":["NONE","NONE"]},"scheduler":{"srsc":"b739","dstv":"0001","tzid":"0001"}}`
 
 Where the following fields are used: + 
 [width="15%"]
 |=======
 |attribute |value |meaning
+|`ercd` |hex value | error code (see table below)
+|`filf` |0..4000 | remaining filter life in hours
 |`fmod` |OFF;ON;AUTO;FAN |Operation mode of the fan
 |`fnsp` |0001..0010 |Fan speed
 |`fnst` |FAN;OFF;ON | state of the fan
 |`nmod` |ON;OFF |Night mode
 |`oson` |ON;OFF |Oscillation mode
-|`qtar' |0001..xxxx |Air quality target
+|`qtar` |0001;0003;0004 |Air quality target (1 highest, 4 lowest quality)
 |`rhtm` |ON;OFF |standby monitoring
+|`wacd` |string |warning code (see table below)
+|=======
+
+Error codes I ran across so far:
+[width="15%"]
+|=======
+|error code|meaning
+|`02C0` |normal
+|`NONE` |active when filter needs replacement
+|=======
+Warning codes I ran across so far:
+[width="15%"]
+|=======
+|error code|meaning
+|`NONE` |normal
+|`FLTR` |active when filter needs replacement
 |=======
