@@ -2,12 +2,19 @@
 The MQTT base topic is structured as follows:`<device_type>/<device_serial>/command `
 So for example for a type 475 air purifier: `475/NN2-EU-XXXXXXXX/`
 
-## Subscribe
+## Commands
+### Subscribe
 `<device_type>/<device_serial>/status/current`
 
-## command message
+### command message
 `<device_type>/<device_serial>/command` 
 
+### Available command messages
+`{"msg":"REQUEST-CURRENT-STATE",
+  "time": "2019-03-08T16:26:23Z"}
+`
+
+## Replies
 ## Meaning of status fields
 As a reply to a REQUEST-CURRENT-STATE request, the machine will reply with the following 2 messages
 
