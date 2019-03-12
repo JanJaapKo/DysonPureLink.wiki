@@ -10,6 +10,8 @@ The following topics are used:
 |`<device_type>/<device_serial>/status/current` |Status of the machine
 |`<device_type>/<device_serial>/status/connection` |Status of the connection
 |`<device_type>/<device_serial>/status/faults` |Fault lists
+|`<device_type>/<device_serial>/status/software` |could not find any messages on this topic
+|`<device_type>/<device_serial>/status/summary` |could not find any messages on this topic
 |`<device_type>/<device_serial>/command` |Topic to publish commands on
 |=======
 
