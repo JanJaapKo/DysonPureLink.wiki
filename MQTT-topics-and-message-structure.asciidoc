@@ -3,6 +3,16 @@ The MQTT base topic is structured as follows:`<device_type>/<device_serial>/comm
 So for example for a type 475 air purifier: `475/NN2-EU-XXXXXXXX/`
 
 ## Topics
+The following topics are used:
+[width="15%"]
+|=======
+|topic |meaning
+|`<device_type>/<device_serial>/status/current` |Status of the machine
+|`<device_type>/<device_serial>/status/connection` |Status of the connection
+|`<device_type>/<device_serial>/status/faults` |Fault lists
+|`<device_type>/<device_serial>/command` |Topic to publish commands on
+|=======
+
 ### Subscribe
 topic: `<device_type>/<device_serial>/status/current` + 
 
