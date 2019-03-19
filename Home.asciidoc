@@ -16,16 +16,21 @@ The plugin is configured with the following parameters:
 # Created devices
 When the plugin is created, the following devices are created in Domoticz:
 
-fanModeUnit = 1
-nightModeUnit = 2
-fanSpeedUnit = 3
-fanOscillationUnit = 4
-standbyMonitoringUnit = 5
-filterLifeUnit = 6
-qualityTargetUnit = 7
-tempHumUnit = 8
-volatileUnit = 9
-particlesUnit = 10
-sleepTimeUnit = 11
-fanStateUnit = 12
 
+
+[width="15%"]
+|=======
+|device|type|function
+|Fan mode|Switch|
+|Night mode|Switch|
+|Fan speed|Selector switch|
+|Oscilation mode|Switch|
+|Standby monitor|Switch|
+|Remaining filter life|Custom
+|Air quality setpoint|Custom
+|Temperature and Humidity|Temp+Hum|
+|Volatile organic|Air quality|
+|Dust|Air quality|
+|Sleep timer|Custom|
+|Fan state|Switch|
+|=======
