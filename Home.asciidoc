@@ -19,18 +19,18 @@ When the plugin is created, the following devices are created in Domoticz:
 
 
 [width="15%", options="header"]
-|=======
-|device|type|function
-|Fan mode|Switch|
-|Night mode|Switch|
-|Fan speed|Selector switch|
-|Oscilation mode|Switch|
-|Standby monitor|Switch|
-|Remaining filter life|Custom|
-|Air quality setpoint|Custom|
+|=============================
+|Device|type|Function
+|Fan mode|Switch|Working mode <ON, OFF, AUTO>
+|Night mode|Switch|Night mode <ON, OFF>
+|Fan speed|Selector switch|Working speed <0..10|AUTO>
+|Oscillation mode|Switch|Oscillation <ON, OFF>
+|Standby monitor|Switch|Monitor sensors in standby <ON, OFF>
+|Remaining filter life|Custom|Remaining filer life <hours>
+|Air quality setpoint|Custom| Air quality setpoint <
 |Temperature and Humidity|Temp+Hum|
 |Volatile organic|Air quality|
 |Dust|Air quality|
 |Sleep timer|Custom|
 |Fan state|Switch|
-|=======
+|=============================
