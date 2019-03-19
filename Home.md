@@ -1,7 +1,12 @@
 # Welcome to the DysonPureLink wiki!
 
-Attempt to build a Domoticz plugin for the Dyson Pure Link devices, starting with the air purifiers.
+This is a Domoticz plugin for the Dyson Pure Link devices, starting with the air purifiers. It provides a control and report interface to the air purifier via the Wifi link.
 
-# Architecture
-The Dyson devices host an MQTT broker to which we can connect. The Dyson app uses the same mechanism. This (should) allow for a publish/subscribe mechanism that lets a client sent a message to control the device or ask for its status.
+# Plugin configuration
+The plugin is configured with the following parameters:
+* IP Address: the IP address of the Dyson device (find this in your routers config. Preferably, reserve an address in the DHCP table of the router to ensure a fixed address)
+* Port number: this should be 1883
+* Dyson type: Type number of your device 
 
+# Created devices
+When the plugin is created, the following devices are created in Domoticz:
