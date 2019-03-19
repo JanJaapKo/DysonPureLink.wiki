@@ -18,7 +18,7 @@ When the plugin is created, the following devices are created in Domoticz:
 
 
 
-[width="15%"]
+[width="15%", options="header"]
 |=======
 |device|type|function
 |Fan mode|Switch|
