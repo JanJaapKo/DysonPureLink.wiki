@@ -12,8 +12,8 @@ The plugin is configured with the following parameters:
 |Port number|Communication port number|1883
 |Dyson type|Type number of your device (see sticker)|475
 |Dyson Serial Number|see sticker/app|
-|Dyson Password|see sticker
-|MQTT Client ID|Optional
+|Dyson Password|see sticker|
+|MQTT Client ID|Optional|
 |Update count (10 sec)|interval for polling the machine times 10 sec (so setting '6' will lead to an update every 60 seconds)|6
 |Debug|sets the logging level (normal logging, debug logging, verbose logging)|normal
 |=============================
