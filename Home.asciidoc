@@ -26,8 +26,8 @@ When the plugin is created, the following devices are created in Domoticz:
 |Fan speed|Selector switch|
 |Oscilation mode|Switch|
 |Standby monitor|Switch|
-|Remaining filter life|Custom
-|Air quality setpoint|Custom
+|Remaining filter life|Custom|
+|Air quality setpoint|Custom|
 |Temperature and Humidity|Temp+Hum|
 |Volatile organic|Air quality|
 |Dust|Air quality|
