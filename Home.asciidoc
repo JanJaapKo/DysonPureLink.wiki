@@ -4,14 +4,19 @@ This is a Domoticz plugin for the Dyson Pure Link devices, starting with the air
 
 # Plugin configuration
 The plugin is configured with the following parameters:
-* IP Address: the IP address of the Dyson device (find this in your routers config. Preferably, reserve an address in the DHCP table of the router to ensure a fixed address);
-* Port number: this should be 1883;
-* Dyson type: Type number of your device (see sticker);
-* Dyson Serial Number: see sticker/app
-* Dyson Password: see sticker
-* MQTT Client ID: Optional
-* Update count (10 sec): interval for polling the machine times 10 sec (so setting '6' will lead to an update evry 60 seconds)
-* Debug: sets the logging level (false: normal logging, true: debug logging, verbose: verbose logging)
+
+[width="15%", options="header"]
+|=============================
+|Parameter|Meaning|Default
+|IP Address|the IP address of the Dyson device (find this in your routers config. Preferably, reserve an address in the DHCP table of the router to ensure a fixed address)|
+|Port number|Communication port number|1883
+|Dyson type|Type number of your device (see sticker)|475
+|Dyson Serial Number|see sticker/app|
+|Dyson Password|see sticker
+|MQTT Client ID|Optional
+|Update count (10 sec)|interval for polling the machine times 10 sec (so setting '6' will lead to an update every 60 seconds)|6
+|Debug|sets the logging level (normal logging, debug logging, verbose logging)|normal
+|=============================
 
 # Created devices
 When the plugin is created, the following devices are created in Domoticz:
