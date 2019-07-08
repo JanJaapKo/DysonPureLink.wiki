@@ -4,7 +4,7 @@ This is a Domoticz plugin for the Dyson Pure Link devices, starting with the air
 
 # Plugin configuration
 The plugin is configured with the following parameters, some of them taken from the product sticker, see an example below:
-
+image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Dyson%20id.png[product sticker]
 
 [width="15%", options="header"]
 |=============================
