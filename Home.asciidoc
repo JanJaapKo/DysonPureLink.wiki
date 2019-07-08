@@ -10,7 +10,7 @@ The plugin is configured with the following parameters:
 |Parameter|Meaning|Default
 |IP Address|the IP address of the Dyson device (find this in your routers config. Preferably, reserve an address in the DHCP table of the router to ensure a fixed address)|
 |Port number|Communication port number|1883
-|Dyson type|Type number of your device (see sticker, last 3 charachters of product SSID)|475
+|Dyson type|Type number of your device (see sticker, last 3 characters of product SSID)|475
 |Dyson Serial Number|see sticker or mobile app, something like NN2-EU-XXXXXXXX|
 |Dyson Password|see sticker|
 |MQTT Client ID|Optional|
