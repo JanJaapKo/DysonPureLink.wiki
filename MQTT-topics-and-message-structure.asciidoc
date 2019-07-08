@@ -32,7 +32,7 @@ Where the following values are possible (more than one can be passed in a single
 [width="15%"]
 |=======
 |attribute |value |meaning
-|`fmod` |OFF;ON;AUTO |Operation mode of the fan
+|`fmod` |OFF;ON;AUTO;FAN |Operation mode of the fan
 |`fnsp` |0001..0010 |Fan speed
 |`nmod` |ON;OFF |Night mode
 |`oson` |ON;OFF |Oscillation mode
