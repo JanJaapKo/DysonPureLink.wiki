@@ -3,7 +3,8 @@
 This is a Domoticz plugin for the Dyson Pure Link devices, starting with the air purifiers. It provides a control and report interface to the air purifier via the Wifi link.
 
 # Plugin configuration
-The plugin is configured with the following parameters:
+The plugin is configured with the following parameters, some of them taken from the product sticker, see an example below:
+
 
 [width="15%", options="header"]
 |=============================
