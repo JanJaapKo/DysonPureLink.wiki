@@ -7,9 +7,6 @@ The plugin is configured with the following parameters, some of them taken from 
 
 image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Dyson id.png[product sticker]
 
-image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Architecture.png[Architecture]
-
-
 [width="15%", options="header"]
 |=============================
 |Parameter|Meaning|Default
