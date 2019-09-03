@@ -37,6 +37,7 @@ Where the following values are possible (more than one can be passed in a single
 |`nmod` |ON;OFF |Night mode
 |`oson` |ON;OFF |Oscillation mode
 |`rhtm` |ON;OFF |standby monitoring
+|`rstf` |RSTF |Reset filter lifetime
 |=======
 
 ## Replies: stats/current
