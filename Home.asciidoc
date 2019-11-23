@@ -3,6 +3,11 @@
 This is a Domoticz plugin for the Dyson Pure Link devices, starting with the air purifiers. It provides a control and report interface to the air purifier via the Wifi link.
 
 # Plugin configuration
+The plugin can be configured in 2 ways:
+* using the credentials provided on the machine which are used during initial setup (machines pre-2018)
+* using the Dyson account credentials (works for older and newer models)
+
+## using machine credentials
 The plugin is configured with the following parameters, some of them taken from the product sticker, see an example below:
 
 image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Dyson id.png[product sticker]
@@ -16,10 +21,25 @@ image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Dyson id.pn
 |Dyson type|Type number of your device (see sticker, last 3 characters of product SSID)|475
 |Dyson Serial Number|see sticker or mobile app, something like NN2-EU-XXXXXXXX|
 |Dyson Password|see sticker|
-|MQTT Client ID|Optional|
-|Update count (10 sec)|interval for polling the machine times 10 sec (so setting '6' will lead to an update every 60 seconds)|6
+|Refresh interval|interval for polling the machine |5m
 |Debug|sets the logging level (normal logging, debug logging, verbose logging)|normal
 |=============================
+
+
+## using Dyson account
+The plugin is configured with the following parameters, which were used to create a Dyson account (they are also used to acces the machine via the app).
+
+
+[width="15%", options="header"]
+|=============================
+|Parameter|Meaning|Default
+|Dyson account email adress|the email address used for the account|
+|Dyson account Password|the password used for the account|
+|Refresh interval|interval for polling the machine |5m
+|Debug|sets the logging level (normal logging, debug logging, verbose logging)|normal
+|=============================
+
+
 
 # Created devices
 When the plugin is created, the following devices are created in Domoticz:
