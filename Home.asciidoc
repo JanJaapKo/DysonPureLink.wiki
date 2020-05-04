@@ -6,6 +6,7 @@ This is a Domoticz plugin for the Dyson Pure Link devices, starting with the air
 The plugin can be configured in 2 ways:
 * using the credentials provided on the machine which are used during initial setup (machines pre-2018)
 * using the Dyson account credentials (works for older and newer models)
+If both are provided, the plugin will first try the cloud account
 
 ## using machine credentials
 The plugin is configured with the following parameters, some of them taken from the product sticker, see an example below:
@@ -42,23 +43,27 @@ The plugin is configured with the following parameters, which were used to creat
 
 
 # Created devices
-When the plugin is created, the following devices are created in Domoticz:
+When the plugin is created, the following devices are created in Domoticz. Not all may be usefull, it is up to the user to set the needed ones to used in Domoticz.
 
 
 
 [width="15%", options="header"]
 |=============================
-|Device|type|Function
-|Fan mode|Switch|Working mode <ON, OFF, AUTO>
-|Fan state|Switch|Fan motor running <ON, OFF>
-|Night mode|Switch|Night mode (dims the display) <ON, OFF>
-|Fan speed|Selector switch|Working speed of the fan <0..10, AUTO>
-|Oscillation mode|Switch|Oscillation (rotation of the fan) <ON, OFF>
-|Standby monitor|Switch|Monitor sensors in standby <ON, OFF>
-|Remaining filter life|Custom|Remaining filer life (hours)
-|Air quality setpoint|Custom| Air quality target (1 highest, 4 lowest quality)
-|Temperature and Humidity|Temp+Hum|Temperature (Celsius) and humidity (%)
-|Volatile organic|Air quality|Volatile components count
-|Dust|Air quality|Particles count
-|Sleep timer|Custom|Sleep timer (minutes)
+|Device|type|Function|machine types
+|Fan mode|Switch|Working mode <ON, OFF, AUTO>|All
+|Fan state|Switch|Fan motor running <ON, OFF>|All
+|Night mode|Switch|Night mode (dims the display) <ON, OFF>|All
+|Fan speed|Selector switch|Working speed of the fan <0..10, AUTO>|All
+|Fan focus|Switch|Focus mode <ON, OFF>|Post 2018 models
+|Oscillation mode|Switch|Oscillation (rotation of the fan) <ON, OFF>|All
+|Standby monitor|Switch|Monitor sensors in standby <ON, OFF>|All
+|Remaining filter life|Custom|Remaining filer life (hours)|All
+|Air quality setpoint|Custom| Air quality target (1 highest, 4 lowest quality)|All
+|Temperature and Humidity|Temp+Hum|Temperature (Celsius) and humidity (%)|All
+|Volatile organic|Air quality|Volatile components count|All
+|Dust|Air quality|Particles count|Pre 2018 models
+|Dust 2,5 pm|Air quality|Particles count smaller than 2,5 micrometer|Post 2018 models
+|Dust 10 pm|Air quality|Particles count smaller than 10 micrometer|Post 2018 models
+|Nitrogen Dioxide Density (NOx)|Air quality|Nitrogen Dioxide Density|Post 2018 models
+|Sleep timer|Custom|Sleep timer (minutes)|All
 |=============================
