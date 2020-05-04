@@ -4,8 +4,10 @@ This is a Domoticz plugin for the Dyson Pure Link devices, starting with the air
 
 # Plugin configuration
 The plugin can be configured in 2 ways:
+
 * using the credentials provided on the machine which are used during initial setup (machines pre-2018)
 * using the Dyson account credentials (works for older and newer models)
+
 If both are provided, the plugin will first try the cloud account
 
 ## using machine credentials
