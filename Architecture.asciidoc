@@ -3,3 +3,8 @@
 The Dyson PureLink machines use the MQTT protocol to connect to our Dyson device. MQTT stands for Message Queue Telemetry Transport. It is a publish/subscribe, extremely simple and lightweight messaging protocol, designed for constrained devices and low-bandwidth, high-latency or unreliable networks. The protocol is ideal for the emerging “machine-to-machine” (M2M) or “Internet of Things” world of connected devices, and for mobile applications where bandwidth and battery power are at a premium. You can read more [here](http://mqtt.org/faq).
 
 image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Architecture.png[Architecture]
+
+# SW design
+
+The module's current structure:
+image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/packages.png[Packages]
