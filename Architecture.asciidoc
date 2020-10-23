@@ -9,3 +9,5 @@ image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Architectur
 The module's current structure:
 
 image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/packages.png[Packages]
+
+image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Classes.png[Classes]
