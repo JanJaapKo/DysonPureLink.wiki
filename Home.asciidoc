@@ -43,7 +43,7 @@ When the plugin is created, the following devices are created in Domoticz. Not a
 |=============================
 |Device|type|Function|machine types
 |Fan mode|Switch|Working mode <ON, OFF, AUTO>|All
-|Fan state|Switch|Fan motor running <ON, OFF>|All
+|Fan state|Switch (read only)|Fan motor running <ON, OFF>|All
 |Night mode|Switch|Night mode (dims the display) <ON, OFF>|All
 |Fan speed|Selector switch|Working speed of the fan <0..10, AUTO>|All
 |Fan focus|Switch|Focus mode <ON, OFF>|Post 2018 models
