@@ -3,13 +3,7 @@
 This is a Domoticz plugin for the Dyson Pure Link devices, starting with the air purifiers. It provides a control and report interface to the air purifier via the Wifi link.
 
 # Plugin configuration
-The plugin can be configured in 2 ways:
-
-* using the credentials provided on the machine which are used during initial setup (machines pre-2018)
-* using the Dyson account credentials (works for older and newer models)
-
-If both are provided, the plugin will first try the cloud account
-
+The plugin configuration using the credentials provided on the machine which are used during initial setup (machines pre-2018) is no longer supported since version 4.0.0 of the plugin. Pull an older version if you do not have a cloud account.
 
 
 [width="15%", options="header"]
@@ -17,22 +11,13 @@ If both are provided, the plugin will first try the cloud account
 |Parameter|Meaning|Default value|mandatory?
 |IP Address|the IP address of the Dyson device (find this in your routers configuration. Preferably, reserve an address in the DHCP table of the router to ensure a fixed address)||always
 |Port number|Communication port number|1883|always
-|Dyson type|Type number of your device (see sticker, last 3 characters of product SSID)|475|only when using local credentials
-|Dyson Serial Number|see sticker or mobile app, something like NN2-EU-XXXXXXXX||only when using local credentials
-|Dyson Password|see sticker||only when using local credentials
 |Dyson account email adress|the email address used for the account||only when using cloud account
 |Dyson account Password|the password used for the account||only when using cloud account
-|Machine name|Name with which the machine is configured in the app||only when more than 1 machine present in cloud account (first of the list will be selected if ommited)
+|Machine name|Name with which the machine is configured in the app||only when more than 1 machine present in cloud account (first of the list will be selected if omitted)
 |Refresh interval|interval for polling the machine |5m|
-|Debug|sets the logging level (normal logging, debug logging, verbose logging)|normal|
+|Debug|sets the logging level (normal logging, debug logging, verbose logging, reset cloud data)|normal|
 |=============================
 
-
-
-## where to find machine credentials
-The plugin can be configured with the local settings from the machine taken from the product sticker, see an example below:
-
-image::https://github.com/JanJaapKo/DysonPureLink/blob/master/images/Dyson id.png[product sticker]
 
 
 # Created devices
