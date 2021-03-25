@@ -13,12 +13,13 @@ The plugin configuration using the credentials provided on the machine which are
 |Port number|Communication port number|1883|always
 |Dyson account email adress|the email address used for the account||only when using cloud account
 |Dyson account Password|the password used for the account||only when using cloud account
+|email verification code|verification code received during the 2-factor authentication|only during setup
 |Machine name|Name with which the machine is configured in the app||only when more than 1 machine present in cloud account (first of the list will be selected if omitted)
 |Refresh interval|interval for polling the machine |5m|
 |Debug|sets the logging level (normal logging, debug logging, verbose logging, reset cloud data)|normal|
 |=============================
 
-
+The plugin retreives the machine's credentials from the Dyson cloud and stores them (encrypted) in the Domoticz database. This way, the plugin only needs to access the cloud once (during setup). If you need or want to refresh this data, the 'Debug' level has the option to reset the cloud data. This will delete the stored data from the Domoticz database and initiate a new request cycle to the Dyson cloud (including new 2-factgor authentication).
 
 # Created devices
 When the plugin is created, the following devices are created in Domoticz. Not all may be useful, it is up to the user to set the needed ones to used in Domoticz.
