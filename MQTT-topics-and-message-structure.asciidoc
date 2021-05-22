@@ -81,8 +81,8 @@ Where the following fields are used: +
 Error codes I ran across so far:
 [width="15%"]
 |=======
-|error code|meaning
-|`02C0` |normal
+|error code|(assumed) meaning
+|`02C0, 02C9` |normal
 |`NONE` |active when filter needs replacement
 |=======
 Warning codes I ran across so far:
